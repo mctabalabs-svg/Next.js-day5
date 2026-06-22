@@ -19,4 +19,5 @@ INSERT INTO products (slug, name, description, price_cents, image_url, in_stock)
   ('jamaican-blue-mountain', 'Jamaican Blue Mountain', 'Exceptionally smooth with mild flavor and sweet finish', 2800, 'https://images.unsplash.com/photo-1523970684751-4e68f6d1cd3a?w=400', 5),
   ('hawaiian-kona', 'Hawaiian Kona', 'Smooth and mellow with hints of nut and chocolate', 2200, 'https://images.unsplash.com/photo-1413613032812-6e270f7e3031?w=400', 10),
   ('tanzanian-peaberry', 'Tanzanian Peaberry', 'Special peaberry beans with intense flavor and winey acidity', 1500, 'https://images.unsplash.com/photo-1520323569230-c7f6c0a64b7f?w=400', 7),
-  ('panama-geisha', 'Panama Geisha', 'Legendary coffee with tea-like characteristics and jasmine aroma', 3500, 'https://images.unsplash.com/photo-1504751502735-08b2a8a2b6c8?w=400', 3);
+  ('panama-geisha', 'Panama Geisha', 'Legendary coffee with tea-like characteristics and jasmine aroma', 3500, 'https://images.unsplash.com/photo-1504751502735-08b2a8a2b6c8?w=400', 3)
+ON CONFLICT (slug) DO NOTHING;

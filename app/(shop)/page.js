@@ -25,7 +25,7 @@ export default async function HomePage() {
           Mctaba Shop
         </p>
         <h1 className="mt-3 text-3xl font-bold tracking-tight text-gray-950 sm:text-4xl">
-          Welcome to Mctaba Shop
+          Welcome to Mctaba Shop — Day 5 Preview
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-7 text-gray-600">
           Discover curated products, fresh updates, and a simple shopping experience.
